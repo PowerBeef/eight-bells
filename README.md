@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://powerbeef.github.io/eight-bells/"><img src="docs/media/play.png" width="360" alt="Play in your browser, on a phone or a computer"></a>
-  <a href="https://github.com/PowerBeef/eight-bells/releases/latest/download/eight-bells.html"><img src="docs/media/download.png" width="360" alt="Download the game: one file, 40 MB"></a>
+  <a href="https://github.com/PowerBeef/eight-bells/releases/latest/download/Eight.Bells.html"><img src="docs/media/download.png" width="360" alt="Download the game: one file, 40 MB"></a>
 </p>
 
 <p align="center">
@@ -86,7 +86,7 @@ Every change you catch goes into the ledger as a photograph, so you can see what
 
 **[Play it in your browser](https://powerbeef.github.io/eight-bells/)**, on a phone or a computer. The first visit downloads about 28 MB, so Wi-Fi is a good idea on a phone.
 
-Or **[download eight-bells.html](https://github.com/PowerBeef/eight-bells/releases/latest/download/eight-bells.html)** (40 MB) and open the file. It is the same game, there is nothing to install, and it needs no internet connection.
+Or **[download Eight.Bells.html](https://github.com/PowerBeef/eight-bells/releases/latest/download/Eight.Bells.html)** (40 MB) and open the file. It is the same game, there is nothing to install, and it needs no internet connection.
 
 Put on headphones, turn off the lamp and choose **Begin the watch**.
 
