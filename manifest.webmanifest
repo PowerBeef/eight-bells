@@ -1,0 +1,23 @@
+{
+ "name": "Eight Bells: The Vigil at Montvesper",
+ "short_name": "Eight Bells",
+ "description": "A first-person horror game in your browser. Watch over a decayed manor until eight in the morning, and turn back if anything has changed.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "landscape",
+ "background_color": "#050404",
+ "theme_color": "#080706",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
