@@ -6,6 +6,7 @@
 </h1>
 
 <p align="center">
+  <a href="https://powerbeef.github.io/eight-bells/"><img src="docs/media/play.png" width="360" alt="Play in your browser, on a phone or a computer"></a>
   <a href="https://github.com/PowerBeef/eight-bells/releases/latest/download/eight-bells.html"><img src="docs/media/download.png" width="360" alt="Download the game: one file, 40 MB"></a>
 </p>
 
@@ -83,15 +84,17 @@ Every change you catch goes into the ledger as a photograph, so you can see what
 
 ## Play it
 
-1. **[Download eight-bells.html](https://github.com/PowerBeef/eight-bells/releases/latest/download/eight-bells.html)** (40 MB).
-2. Open the file in an up-to-date browser. There is nothing to install, and it needs no internet connection.
-3. Put on headphones, turn off the lamp and choose **Begin the watch**.
+**[Play it in your browser](https://powerbeef.github.io/eight-bells/)**, on a phone or a computer. The first visit downloads about 28 MB, so Wi-Fi is a good idea on a phone.
 
-| Where | How |
-|---|---|
-| **Windows, Mac, Linux** | Double-click the file. Press <kbd>F11</kbd> for full screen. |
-| **Android** | Open the file from your downloads in your browser and hold the phone sideways. |
-| **iPhone, iPad** | Not from a download, for now. iOS only previews a saved web page and does not run it. |
+Or **[download eight-bells.html](https://github.com/PowerBeef/eight-bells/releases/latest/download/eight-bells.html)** (40 MB) and open the file. It is the same game, there is nothing to install, and it needs no internet connection.
+
+Put on headphones, turn off the lamp and choose **Begin the watch**.
+
+| Where | Online | From the download |
+|---|---|---|
+| **Windows, Mac, Linux** | Open the link. Press <kbd>F11</kbd> for full screen. | Double-click the file. |
+| **Android** | Open the link and hold the phone sideways. | Open the file from your downloads in your browser. |
+| **iPhone, iPad** | Open the link in Safari and hold it sideways. For full screen on iPhone, choose **Share**, then **Add to Home Screen**. | iOS only previews a saved web page and does not run it. |
 
 The game is made for recent high-end phones and for computers with a capable graphics chip, in a browser with WebGL 2. It adjusts its sharpness to your device as you play. Your ledger and settings stay in your browser.
 
